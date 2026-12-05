@@ -36,6 +36,7 @@ This is just a beginning.
 - [Hackaday.io](https://hackaday.io/)
 - [Kitspace](https://kitspace.org/)
 - [Maker Pro](https://maker.pro)
+- [Tovior PCB Impedance Calculator](https://tovior.com/resources/impedance-calculator/)
 
 #### LED Lighting
 
