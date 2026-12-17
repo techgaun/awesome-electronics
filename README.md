@@ -62,3 +62,4 @@ This is just a beginning.
 - [Voltage Drop Calculator](http://wiresizecalculator.net/calculators/voltagedrop.htm)
 - [Antenna Generator](https://antennagenerator.com) - Free NFC antenna design calculator. Calculate coil dimensions, inductance, Q-factor, and impedance for ISO 14443 and ISO 15693 NFC antennas.
 - [Speaker Wire Gauge Calculator](https://theaudiostuff.com/tools/speaker-cable-calculator/) - Speaker cable resistance, damping factor and level loss in dB for any wire gauge and length.
+- [Capacitor Code Calculator](https://github.com/wst2zy2wst-pixel/capacitor-code-calculator) - Decode three- and four-digit capacitor markings in JavaScript or look up nominal values in a 71-row conversion table.
