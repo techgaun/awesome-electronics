@@ -22,6 +22,7 @@ This is just a beginning.
 
 - [All About Circuits - Lessons in Electric Circuits](https://www.allaboutcircuits.com/textbook/)
 - [Digilent Real Analog](https://learn.digilentinc.com/classroom/realanalog/)
+- [Sidechair - Electronics: From Current to Robots](https://sidechair.io/courses/electronics-current-to-robots/)
 
 ### Platforms
 
