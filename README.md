@@ -29,6 +29,7 @@ This is just a beginning.
 - [Circuito.io](https://www.circuito.io/app)
 - [Circuits.io](https://circuits.io/)
 - [Maker.io](https://www.digikey.com/en/maker)
+- [BotsTest AI Lab](https://ai.botstest.com/) - Browser-based URDF/MJCF/SDF/USDA/GLB 3D robot inspector and multi-engine closed-loop control simulator (PID, LQR, MPC, ADRC, Impedance) supporting 74 official robot models
 
 ### Projects Resources
 
